@@ -2,7 +2,7 @@
 document_id: "university_energy_systems_and_grid_engineering_en:introduction"
 series_id: "university_energy_systems_and_grid_engineering_en:_index"
 series_part: 1
-document_version: "0.1.1"
+document_version: "0.1.2"
 created: "2026-11-26"
 updated: "2026-11-29"
 title: "Introduction – Energy Systems and Grid Engineering"
@@ -67,6 +67,8 @@ Electrical engineering provides equipment models, while thermodynamics explains 
 Weather-dependent generation, distributed resources and electrification of further areas of consumption are changing grid operation. The IEA report Electricity Grids and Secure Energy Transitions (2023) describes the need for modernised grids and more flexible systems. Storage, flexible demand and digital monitoring can contribute. Their benefits depend on location, operating conditions and grid constraints. Digitalisation also creates requirements for data quality, communications and security.
 
 ## Outlook for further study {#S5}
+
+Further study ranges from the foundations through numerical grid models to the analysis and optimisation of complex energy systems. Research and elective studies connect these methods with concrete grid problems.
 
 Energy systems and grid engineering combines the study of energy and power with spatial grid models, changes over time and technical operating limits. Together these provide the basis for reasoned decisions about supply, storage and grid expansion. The course provides theoretical foundations and calculation methods; it does not qualify learners to work on electrical installations. The [course overview](20-Overview.md) shows the learning path that builds on these foundations.
 

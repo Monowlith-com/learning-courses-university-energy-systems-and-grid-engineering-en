@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Voltage regulation</title><desc>Linearized receiving voltages before compensation, after compensation and after an additional tap change.</desc>
+<rect width="960" height="600" fill="#f7fafc"/>
+<text x="480" y="55" font-family="sans-serif" font-size="34" text-anchor="middle" fill="#18324b">Voltage regulation</text>
+<line x1="130" y1="140" x2="130" y2="470" stroke="#496782" stroke-width="3" />
+<line x1="130" y1="470" x2="890" y2="470" stroke="#496782" stroke-width="3" />
+<text x="150" y="105" font-family="sans-serif" font-size="22" text-anchor="start" fill="#18324b">Voltage [p.u.]</text>
+<line x1="130" y1="470.0" x2="890" y2="470.0" stroke="#d1dce5" stroke-width="1" />
+<text x="116" y="477.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#18324b">0.94</text>
+<line x1="130" y1="360.0" x2="890" y2="360.0" stroke="#d1dce5" stroke-width="1" />
+<text x="116" y="367.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#18324b">0.96</text>
+<line x1="130" y1="250.0" x2="890" y2="250.0" stroke="#d1dce5" stroke-width="1" />
+<text x="116" y="257.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#18324b">0.98</text>
+<line x1="130" y1="140.0" x2="890" y2="140.0" stroke="#d1dce5" stroke-width="1" />
+<text x="116" y="147.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#18324b">1.00</text>
+<rect x="210" y="371.0" width="120" height="99.0" fill="#397b9c"/>
+<text x="270" y="359.0" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#18324b">0.958</text>
+<text x="270" y="505" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#18324b">No comp.</text>
+<rect x="450" y="305.0" width="120" height="165.0" fill="#397b9c"/>
+<text x="510" y="293.0" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#18324b">0.97</text>
+<text x="510" y="505" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#18324b">With comp.</text>
+<rect x="690" y="236.2499999999997" width="120" height="233.7500000000003" fill="#397b9c"/>
+<text x="750" y="224.2499999999997" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#18324b">0.9825</text>
+<text x="750" y="505" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#18324b">With tap</text>
+<text x="480" y="560" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#18324b">Approximate model</text>
+</svg>

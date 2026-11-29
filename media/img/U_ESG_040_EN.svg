@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Distributed generation</title><desc>Approximate voltage versus generation for two reactive power values; illustrative limit at 1.04 p.u.</desc>
+<rect width="960" height="600" fill="#f7fafc"/>
+<text x="480" y="55" font-family="sans-serif" font-size="34" text-anchor="middle" fill="#18324b">Distributed generation</text>
+<line x1="130" y1="140" x2="130" y2="470" stroke="#496782" stroke-width="3" />
+<line x1="130" y1="470" x2="870" y2="470" stroke="#496782" stroke-width="3" />
+<text x="145" y="105" font-family="sans-serif" font-size="22" text-anchor="start" fill="#18324b">v [p.u.]</text>
+<text x="500" y="550" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#18324b">pG [p.u.]</text>
+<line x1="130" y1="470.0" x2="870" y2="470.0" stroke="#d1dce5" stroke-width="1" />
+<text x="115" y="476.0" font-family="sans-serif" font-size="18" text-anchor="end" fill="#18324b">0.97</text>
+<line x1="130" y1="370.9999999999999" x2="870" y2="370.9999999999999" stroke="#d1dce5" stroke-width="1" />
+<text x="115" y="376.9999999999999" font-family="sans-serif" font-size="18" text-anchor="end" fill="#18324b">1.00</text>
+<line x1="130" y1="238.9999999999998" x2="870" y2="238.9999999999998" stroke="#d1dce5" stroke-width="1" />
+<text x="115" y="244.9999999999998" font-family="sans-serif" font-size="18" text-anchor="end" fill="#18324b">1.04</text>
+<line x1="130" y1="139.99999999999972" x2="870" y2="139.99999999999972" stroke="#d1dce5" stroke-width="1" />
+<text x="115" y="145.99999999999972" font-family="sans-serif" font-size="18" text-anchor="end" fill="#18324b">1.07</text>
+<text x="130.0" y="497" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#18324b">0</text>
+<text x="315.0" y="497" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#18324b">0.25</text>
+<text x="500.0" y="497" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#18324b">0.5</text>
+<text x="685.0" y="497" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#18324b">0.75</text>
+<text x="870.0" y="497" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#18324b">1</text>
+<line x1="130.0" y1="430.4" x2="870.0" y2="166.39999999999975" stroke="#397b9c" stroke-width="4" />
+<text x="690" y="217.76000000000008" font-family="sans-serif" font-size="20" text-anchor="start" fill="#397b9c">qG = 0</text>
+<line x1="130.0" y1="450.2" x2="870.0" y2="186.19999999999976" stroke="#167a70" stroke-width="4" />
+<text x="690" y="273.56000000000006" font-family="sans-serif" font-size="20" text-anchor="start" fill="#167a70">qG = −0.15</text>
+<line x1="130" y1="238.9999999999998" x2="870" y2="238.9999999999998" stroke="#b45309" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="140" y="228.9999999999998" font-family="sans-serif" font-size="18" text-anchor="start" fill="#b45309">Example limit 1.04</text>
+</svg>

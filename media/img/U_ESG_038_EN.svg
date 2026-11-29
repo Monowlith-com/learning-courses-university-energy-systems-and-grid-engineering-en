@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Radial power flow</title><desc>Three-bus feeder with two loads; backward sweep towards the source and forward sweep towards loads.</desc>
+<rect width="960" height="600" fill="#f7fafc"/>
+<text x="480" y="55" font-family="sans-serif" font-size="34" text-anchor="middle" fill="#18324b">Radial power flow</text>
+<circle cx="150" cy="270" r="28" fill="#d7e9f3" stroke="#18324b" stroke-width="3"/>
+<text x="150" y="220" font-family="sans-serif" font-size="24" text-anchor="middle" fill="#18324b">Source</text>
+<text x="150" y="280" font-family="sans-serif" font-size="25" text-anchor="middle" fill="#18324b">0</text>
+<circle cx="480" cy="270" r="28" fill="#d7e9f3" stroke="#18324b" stroke-width="3"/>
+<text x="480" y="220" font-family="sans-serif" font-size="24" text-anchor="middle" fill="#18324b">Bus 1</text>
+<text x="480" y="280" font-family="sans-serif" font-size="25" text-anchor="middle" fill="#18324b">1</text>
+<circle cx="810" cy="270" r="28" fill="#d7e9f3" stroke="#18324b" stroke-width="3"/>
+<text x="810" y="220" font-family="sans-serif" font-size="24" text-anchor="middle" fill="#18324b">Bus 2</text>
+<text x="810" y="280" font-family="sans-serif" font-size="25" text-anchor="middle" fill="#18324b">2</text>
+<line x1="178" y1="270" x2="452" y2="270" stroke="#496782" stroke-width="3" />
+<line x1="508" y1="270" x2="782" y2="270" stroke="#496782" stroke-width="3" />
+<text x="315" y="250" font-family="sans-serif" font-size="24" text-anchor="middle" fill="#18324b">z01</text>
+<text x="645" y="250" font-family="sans-serif" font-size="24" text-anchor="middle" fill="#18324b">z12</text>
+<line x1="480" y1="298" x2="480" y2="365" stroke="#496782" stroke-width="3" />
+<line x1="810" y1="298" x2="810" y2="365" stroke="#496782" stroke-width="3" />
+<text x="480" y="400" font-family="sans-serif" font-size="24" text-anchor="middle" fill="#18324b">s1 = 0.20 + j0.08</text>
+<text x="810" y="400" font-family="sans-serif" font-size="24" text-anchor="middle" fill="#18324b">s2 = 0.15 + j0.06</text>
+<line x1="800" y1="130" x2="160" y2="130" stroke="#b45309" stroke-width="3" />
+<path d="M160 130 l18 -10 v20 Z" fill="#b45309"/>
+<text x="480" y="112" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#18324b">Backward: sum currents</text>
+<line x1="160" y1="465" x2="800" y2="465" stroke="#167a70" stroke-width="3" />
+<path d="M800 465 l-18 -10 v20 Z" fill="#167a70"/>
+<text x="480" y="510" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#18324b">Forward: update voltages</text>
+</svg>

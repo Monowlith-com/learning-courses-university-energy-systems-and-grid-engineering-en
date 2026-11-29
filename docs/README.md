@@ -8,8 +8,8 @@ Structured learning course in English.
 ![language](https://img.shields.io/badge/language-EN-blue?style=flat-square)
 ![level](https://img.shields.io/badge/level-university-blue?style=flat-square)
 ![subject](https://img.shields.io/badge/subject-Energy%20Systems%20and%20Grid%20Engineering-blue?style=flat-square)
-![modules](https://img.shields.io/badge/modules-7-blue?style=flat-square)
-![lessons](https://img.shields.io/badge/lessons-21-blue?style=flat-square)
+![modules](https://img.shields.io/badge/modules-22-blue?style=flat-square)
+![lessons](https://img.shields.io/badge/lessons-83-blue?style=flat-square)
 ![license](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-green?style=flat-square)
 ![Last commit](https://img.shields.io/github/last-commit/monowlith-com/learning-courses-university-energy-systems-and-grid-engineering-en?style=flat-square)
 
@@ -21,7 +21,7 @@ Structured learning course in English.
 
 ## Overview
 
-This course contains 21 lessons in 7 modules. Study in sequence or use the materials for reference, revision and further study. They do not replace formal education or an accredited qualification.
+This course contains 83 lessons in 22 modules. Study in sequence or use the materials for reference, revision and further study. They do not replace formal education or an accredited qualification.
 
 ## Contents
 
