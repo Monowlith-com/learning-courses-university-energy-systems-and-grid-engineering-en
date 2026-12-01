@@ -2,7 +2,7 @@
 document_id: university_energy_systems_and_grid_engineering_en:sources
 series_id: university_energy_systems_and_grid_engineering_en:_index
 series_part: 87
-document_version: "0.2.17"
+document_version: "0.2.18"
 created: '2026-11-23'
 updated: "2026-12-01"
 title: Sources
@@ -30,7 +30,7 @@ University curriculum and subject references for **lessons authored in this vers
 
 ## KIT, Institut für Elektroenergiesysteme und Hochspannungstechnik {#S1}
 
-- [KIT, Institut für Elektroenergiesysteme und Hochspannungstechnik – Elektrische Energienetze](https://www.ieh.kit.edu/2448_bee.php) · EEN lecture contents (winter semester), sections 1–5; three-phase power, power flow, networks and faults · Last accessed: 2026-11-23
+- [KIT, Institut für Elektroenergiesysteme und Hochspannungstechnik – Elektrische Energienetze](https://www.ieh.kit.edu/2448_bee.php) · EEN lecture contents (winter semester), sections 1–5; three-phase power, power flow, networks and faults · Last accessed: 2026-12-01
   All lesson citations: [Introduction](10-Introduction.md), [M1-L2](30-M01-L02.md), [M1-L3](30-M01-L03.md), [M2-L1](30-M02-L01.md), [M2-L2](30-M02-L02.md), [M2-L3](30-M02-L03.md), [M4-L1](30-M04-L01.md), [M4-L2](30-M04-L02.md), [M4-L3](30-M04-L03.md), [M5-L1](30-M05-L01.md), [M5-L2](30-M05-L02.md), [M5-L3](30-M05-L03.md), [M6-L1](30-M06-L01.md), [M7-L1](30-M07-L01.md), [M9-L1](30-M09-L01.md), [M9-L3](30-M09-L03.md)
 
 Used in: [M1-L2](30-M01-L02.md), [M1-L3](30-M01-L03.md), [M2-L1](30-M02-L01.md), [M2-L2](30-M02-L02.md), [M2-L3](30-M02-L03.md), [M4-L1](30-M04-L01.md), [M4-L2](30-M04-L02.md), [M4-L3](30-M04-L03.md), [M5-L1](30-M05-L01.md), [M5-L2](30-M05-L02.md), [M5-L3](30-M05-L03.md), [M6-L1](30-M06-L01.md), [M7-L1](30-M07-L01.md)
@@ -244,7 +244,7 @@ Used in: [M11-L1](30-M11-L01.md), [M11-L2](30-M11-L02.md), [M11-L4](30-M11-L04.m
 
 ## U.S. Department of Energy – Small Wind Guidebook {#S32}
 
-- [U.S. Department of Energy – Small Wind Guidebook](https://www.energy.gov/cmei/systems/windexchange/small-wind-guidebook) · Relevance to Course references: Small Wind Guidebook · Last accessed: 2026-11-25
+- [U.S. Department of Energy – Small Wind Guidebook](https://www.energy.gov/cmei/systems/windexchange/small-wind-guidebook) · Sections on wind resources, system sizing and grid connection; background on small wind systems · Last accessed: 2026-12-01
   All lesson citations: [M11-L2](30-M11-L02.md)
 
 Used in: [M11-L2](30-M11-L02.md)

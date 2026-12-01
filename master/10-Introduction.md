@@ -2,9 +2,9 @@
 document_id: "university_energy_systems_and_grid_engineering_en:introduction"
 series_id: "university_energy_systems_and_grid_engineering_en:_index"
 series_part: 1
-document_version: "0.1.2"
+document_version: "0.1.3"
 created: "2026-11-26"
-updated: "2026-11-29"
+updated: "2026-12-01"
 title: "Introduction – Energy Systems and Grid Engineering"
 author: "Stephan Kühn"
 document_type: "Companion material"
@@ -74,7 +74,7 @@ Energy systems and grid engineering combines the study of energy and power with 
 
 ## Sources {#S6}
 
-- [KIT, Institute of Electric Energy Systems and High-Voltage Technology – Elektrische Energienetze](https://www.ieh.kit.edu/2448_bee.php) · EEN contents, structure of electric power supply and grid models · Last accessed: 2026-11-23
+- [KIT, Institute of Electric Energy Systems and High-Voltage Technology – Elektrische Energienetze](https://www.ieh.kit.edu/2448_bee.php) · EEN contents, structure of electric power supply and grid models · Last accessed: 2026-12-01
 - [KIT, Elektrotechnisches Institut – Vertiefungsrichtung Elektrische Energietechnik](https://www.eti.kit.edu/730.php) · Description of the field and equipment · Last accessed: 2026-11-23
 - [Bundesnetzagentur – Redispatch](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Netzengpassmanagement/Engpassmanagement/Redispatch/artikel.html) · Introduction, congestion relief · Last accessed: 2026-11-23
 - [Engineering and Technology History Wiki (IEEE Milestone) – Pearl Street Station, 1882](https://ethw.org/Milestones:Pearl_Street_Station,_1882) · Pearl Street in 1882 and AC transformers · Last accessed: 2026-11-29 · Content verified: 2026-11-29
